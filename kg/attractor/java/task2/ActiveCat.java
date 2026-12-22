@@ -16,9 +16,9 @@ public final class ActiveCat {
             "Millie", "Daisy", "Jasper", "Misty", "Minka");
     private final String name;
 
-    private ??? action;
+    private Action action;
 
-    public ActiveCat(??? action) {
+    public ActiveCat(Action action) {
         name = names.get(r.nextInt(names.size()));
         this.action = action;
     }
@@ -44,6 +44,18 @@ public final class ActiveCat {
 
     public static String eat() {
         return "Я кушаю!";
+    }
+
+    public static String hunting () {
+        return "Я охочусь на мышь!";
+    }
+
+    public static String toSharpen() {
+        return "Я точу когти!";
+    }
+
+    public static String look() {
+        return "Я смотрю в окно!";
     }
     /*****/
 }
